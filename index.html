@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WorkMatch - スキル・仕事マッチング</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="#" class="logo">WorkMatch</a>
+      <nav class="nav">
+        <a href="#services">サービス一覧</a>
+        <a href="job-detail.html">仕事の詳細・チャット</a>
+        <a href="#how-it-works">使い方</a>
+        <a href="#categories">カテゴリ</a>
+        <a href="mypage.html">マイページ</a>
+      </nav>
+      <div class="header-actions">
+        <a href="mypage.html" class="btn btn-ghost">マイページ</a>
+        <a href="#" class="btn btn-primary">無料会員登録</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h1 class="hero-title">あなたのスキルを、<br>誰かの「できた」に。</h1>
+        <p class="hero-lead">専門家と依頼者をつなぐ、スキルシェア・仕事マッチングプラットフォーム</p>
+        <div class="hero-search">
+          <input type="search" id="heroSearch" placeholder="例：ライティング、デザイン、翻訳..." class="hero-search-input" aria-label="サービスを検索">
+          <select id="heroCategory" class="hero-search-select" aria-label="カテゴリ">
+            <option value="">すべてのカテゴリ</option>
+            <option value="writing">ライティング</option>
+            <option value="design">デザイン</option>
+            <option value="translation">翻訳</option>
+            <option value="consulting">コンサル</option>
+            <option value="programming">プログラミング</option>
+            <option value="other">その他</option>
+          </select>
+          <button type="button" class="btn btn-primary btn-search" id="heroSearchBtn">検索</button>
+        </div>
+        <div class="hero-stats">
+          <span><strong>12,000+</strong> 出品者</span>
+          <span><strong>50,000+</strong> サービス</span>
+          <span><strong>98%</strong> 満足度</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" id="categories">
+      <div class="container">
+        <h2 class="section-title">カテゴリから探す</h2>
+        <div class="category-grid">
+          <a href="#" class="category-card" data-category="writing">
+            <span class="category-icon">✍️</span>
+            <span class="category-name">ライティング</span>
+          </a>
+          <a href="#" class="category-card" data-category="design">
+            <span class="category-icon">🎨</span>
+            <span class="category-name">デザイン</span>
+          </a>
+          <a href="#" class="category-card" data-category="translation">
+            <span class="category-icon">🌐</span>
+            <span class="category-name">翻訳</span>
+          </a>
+          <a href="#" class="category-card" data-category="consulting">
+            <span class="category-icon">💼</span>
+            <span class="category-name">コンサル</span>
+          </a>
+          <a href="#" class="category-card" data-category="programming">
+            <span class="category-icon">💻</span>
+            <span class="category-name">プログラミング</span>
+          </a>
+          <a href="#" class="category-card" data-category="other">
+            <span class="category-icon">✨</span>
+            <span class="category-name">その他</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">人気のサービス</h2>
+          <div class="filter-bar">
+            <select id="sortSelect" class="filter-select" aria-label="並び替え">
+              <option value="popular">人気順</option>
+              <option value="new">新着順</option>
+              <option value="price-low">価格が安い順</option>
+              <option value="price-high">価格が高い順</option>
+            </select>
+            <select id="categoryFilter" class="filter-select" aria-label="カテゴリで絞り込み">
+              <option value="">すべて</option>
+              <option value="writing">ライティング</option>
+              <option value="design">デザイン</option>
+              <option value="translation">翻訳</option>
+              <option value="consulting">コンサル</option>
+              <option value="programming">プログラミング</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+        </div>
+        <div class="service-grid" id="serviceGrid">
+          <!-- カードはJSで生成 -->
+        </div>
+        <div class="load-more-wrap">
+          <button type="button" class="btn btn-outline" id="loadMoreBtn">もっと見る</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title">利用の流れ</h2>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">1</span>
+            <h3>検索する</h3>
+            <p>やりたいことやキーワードでサービスを検索</p>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <h3>依頼する</h3>
+            <p>気になる出品者にメッセージで依頼内容を送信</p>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <h3>納品・完了</h3>
+            <p>成果物を受け取り、評価でお礼を伝えよう</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <div class="cta-inner">
+          <h2>まずは無料で始めよう</h2>
+          <p>会員登録は無料。スキルを売るも買うも、あなたのペースで。</p>
+          <div class="cta-buttons">
+            <a href="#" class="btn btn-primary btn-lg">無料会員登録</a>
+            <a href="#" class="btn btn-outline btn-lg">出品者になる</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#" class="logo">WorkMatch</a>
+          <p>スキルシェア・仕事マッチング</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">利用規約</a>
+          <a href="#">プライバシーポリシー</a>
+          <a href="#">特定商取引法に基づく表記</a>
+          <a href="#">お問い合わせ</a>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; WorkMatch Mock. モックアップです。</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>建設現場 作業員募集｜WorkMatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">WorkMatch</a>
+      <nav class="nav">
+        <a href="index.html#services">サービス一覧</a>
+        <a href="index.html#how-it-works">使い方</a>
+        <a href="index.html#categories">カテゴリ</a>
+      </nav>
+      <div class="header-actions">
+        <a href="mypage.html" class="btn btn-ghost">マイページ</a>
+        <a href="#" class="btn btn-primary">ログアウト</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container container--wide">
+      <a href="index.html" class="back-link">← 一覧に戻る</a>
+
+      <div class="job-detail-layout">
+        <!-- 左: 募集要項 -->
+        <section class="job-detail-card">
+          <span class="job-badge job-badge--construction">建設業</span>
+          <h1 class="job-detail-title">建設現場 作業員（正社員・経験者優遇）</h1>
+          <div class="job-detail-meta">
+            <span>株式会社 山田建設</span>
+            <span>東京都江東区</span>
+            <span>掲載日：2025/02/20</span>
+          </div>
+
+          <div class="job-detail-section">
+            <h2>仕事内容</h2>
+            <p>マンション・戸建ての建築現場における躯体工事（鉄筋・型枠・コンクリート）の作業全般。経験に応じて段取り・指導業務にも携わっていただきます。</p>
+          </div>
+
+          <div class="job-detail-section">
+            <h2>募集要項</h2>
+            <dl class="job-spec-list">
+              <dt>雇用形態</dt>
+              <dd>正社員</dd>
+              <dt>給与</dt>
+              <dd>月給 28万円〜35万円（経験・能力により優遇）</dd>
+              <dt>勤務地</dt>
+              <dd>東京都内の現場（江東区・江戸川区周辺が中心）</dd>
+              <dt>勤務時間</dt>
+              <dd>7:00〜17:00（休憩1h）※現場により変動あり</dd>
+              <dt>休日・休暇</dt>
+              <dd>週休2日制（土日）、祝日、年末年始、有給</dd>
+              <dt>待遇</dt>
+              <dd>社会保険完備、交通費支給、資格手当（足場・玉掛け等）</dd>
+            </dl>
+          </div>
+
+          <div class="job-detail-section">
+            <h2>応募資格</h2>
+            <ul>
+              <li>建設業での作業経験（未経験可のポジションも別途あり）</li>
+              <li>普通免許（現場への移動のため）</li>
+              <li>健康で体力に自信のある方</li>
+            </ul>
+          </div>
+
+          <div class="job-detail-actions">
+            <button type="button" class="btn btn-primary btn-lg">この仕事に応募する</button>
+          </div>
+        </section>
+
+        <!-- 右: チャット（マッチング後のやりとり） -->
+        <aside class="chat-panel">
+          <div class="chat-panel-header">
+            <h2 class="chat-panel-title">やりとり</h2>
+            <span class="chat-panel-status chat-panel-status--matching">マッチング中</span>
+          </div>
+          <p class="chat-panel-desc">条件の確認や日程調整はこちらでメッセージのやりとりができます。</p>
+
+          <div class="chat-messages" id="chatMessages">
+            <div class="chat-msg chat-msg--other">
+              <div class="chat-msg-avatar">山</div>
+              <div class="chat-msg-body">
+                <span class="chat-msg-sender">山田建設（採用担当）</span>
+                <p class="chat-msg-text">はじめまして。応募ありがとうございます。現場は江東区のマンション新築で、3月からスタート予定です。週5日・土日休みで問題ないか教えてください。</p>
+                <span class="chat-msg-time">2/22 10:30</span>
+              </div>
+            </div>
+            <div class="chat-msg chat-msg--mine">
+              <div class="chat-msg-body">
+                <span class="chat-msg-sender">自分</span>
+                <p class="chat-msg-text">お世話になります。土日休みで大丈夫です。経験は鉄筋2年、型枠は未経験ですが覚えたいです。</p>
+                <span class="chat-msg-time">2/22 14:15</span>
+              </div>
+            </div>
+            <div class="chat-msg chat-msg--other">
+              <div class="chat-msg-avatar">山</div>
+              <div class="chat-msg-body">
+                <span class="chat-msg-sender">山田建設（採用担当）</span>
+                <p class="chat-msg-text">型枠は現場で指導しますので問題ありません。給与は経験を考慮して月給30万円〜でご相談可能です。面接の日程は今週の木金か来週でいかがでしょうか。</p>
+                <span class="chat-msg-time">2/23 09:00</span>
+              </div>
+            </div>
+            <div class="chat-msg chat-msg--mine">
+              <div class="chat-msg-body">
+                <span class="chat-msg-sender">自分</span>
+                <p class="chat-msg-text">ありがとうございます。来週の火曜か水曜でしたら伺えます。</p>
+                <span class="chat-msg-time">2/23 11:20</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-input-area">
+            <textarea id="chatInput" class="chat-input" placeholder="メッセージを入力..." rows="2"></textarea>
+            <button type="button" class="btn btn-primary chat-send-btn" id="chatSendBtn">送信</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">WorkMatch</a>
+          <p>スキルシェア・仕事マッチング</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">利用規約</a>
+          <a href="#">プライバシーポリシー</a>
+          <a href="#">お問い合わせ</a>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; WorkMatch Mock.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var chatInput = document.getElementById('chatInput');
+      var chatSendBtn = document.getElementById('chatSendBtn');
+      var chatMessages = document.getElementById('chatMessages');
+      if (chatSendBtn && chatInput) {
+        chatSendBtn.addEventListener('click', function () {
+          var text = (chatInput.value || '').trim();
+          if (!text) return;
+          var time = new Date();
+          var timeStr = time.getMonth() + 1 + '/' + time.getDate() + ' ' + time.getHours() + ':' + (time.getMinutes() < 10 ? '0' : '') + time.getMinutes();
+          var html = '<div class="chat-msg chat-msg--mine"><div class="chat-msg-body"><span class="chat-msg-sender">自分</span><p class="chat-msg-text">' + text.replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '<br>') + '</p><span class="chat-msg-time">' + timeStr + '</span></div></div>';
+          chatMessages.insertAdjacentHTML('beforeend', html);
+          chatInput.value = '';
+          chatMessages.scrollTop = chatMessages.scrollHeight;
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

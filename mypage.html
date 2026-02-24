@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>マイページ｜WorkMatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">WorkMatch</a>
+      <nav class="nav">
+        <a href="index.html#services">サービス一覧</a>
+        <a href="index.html#how-it-works">使い方</a>
+        <a href="index.html#categories">カテゴリ</a>
+      </nav>
+      <div class="header-actions">
+        <a href="mypage.html" class="btn btn-ghost">マイページ</a>
+        <a href="#" class="btn btn-primary">ログアウト</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container container--wide">
+      <h1 class="page-title">マイページ</h1>
+
+      <!-- プロフィール概要 -->
+      <section class="mypage-profile-card">
+        <div class="mypage-profile-header">
+          <div class="mypage-avatar">田</div>
+          <div class="mypage-profile-info">
+            <h2 class="mypage-name">田中 太郎</h2>
+            <p class="mypage-handle">@tanaka_taro</p>
+            <p class="mypage-bio">建設現場で10年。鉄筋・型枠を中心に経験。未経験の方の指導もお任せください。</p>
+            <div class="mypage-stats">
+              <span>出品 <strong>8</strong> サービス</span>
+              <span>成約 <strong>42</strong> 件</span>
+              <span>評価 <strong>4.8</strong> ★</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn-outline">プロフィールを編集</a>
+        </div>
+      </section>
+
+      <!-- タブナビ -->
+      <nav class="mypage-tabs" role="tablist">
+        <a href="#portfolio" class="mypage-tab mypage-tab--active" role="tab" aria-selected="true">ポートフォリオ</a>
+        <a href="#achievements" class="mypage-tab" role="tab">実績</a>
+        <a href="#reviews" class="mypage-tab" role="tab">レビュー</a>
+      </nav>
+
+      <!-- ポートフォリオ -->
+      <section class="mypage-section" id="portfolio">
+        <h2 class="mypage-section-title">ポートフォリオ</h2>
+        <p class="mypage-section-desc">提供しているサービス・スキルの一覧です。</p>
+        <div class="portfolio-grid">
+          <article class="portfolio-card">
+            <div class="portfolio-card-thumb">🏗️</div>
+            <div class="portfolio-card-body">
+              <h3>建設現場 作業指導（1日〜）</h3>
+              <p>鉄筋・型枠の基本から現場での段取りまで。未経験者OK。</p>
+              <p class="portfolio-card-price">¥5,000〜/日</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-card-thumb">📐</div>
+            <div class="portfolio-card-body">
+              <h3>図面読み・墨出しサポート</h3>
+              <p>図面の読み方、現場での墨出し作業のレクチャー。</p>
+              <p class="portfolio-card-price">¥8,000〜/回</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-card-thumb">🔧</div>
+            <div class="portfolio-card-body">
+              <h3>現場見学・職業体験コーディネート</h3>
+              <p>学生・転職希望者の現場見学を手配・同行します。</p>
+              <p class="portfolio-card-price">¥10,000〜</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 実績 -->
+      <section class="mypage-section" id="achievements">
+        <h2 class="mypage-section-title">実績</h2>
+        <p class="mypage-section-desc">これまでの成約・納品実績です。</p>
+        <div class="achievement-list">
+          <div class="achievement-item">
+            <span class="achievement-date">2025/02</span>
+            <div class="achievement-content">
+              <strong>建設現場 作業指導</strong> — 3日間の現場指導を実施。依頼者から「丁寧で分かりやすかった」と評価。
+            </div>
+          </div>
+          <div class="achievement-item">
+            <span class="achievement-date">2025/01</span>
+            <div class="achievement-content">
+              <strong>図面読み・墨出しサポート</strong> — 新人向けに図面の読み方と墨出しをレクチャー。2回実施。
+            </div>
+          </div>
+          <div class="achievement-item">
+            <span class="achievement-date">2024/12</span>
+            <div class="achievement-content">
+              <strong>現場見学コーディネート</strong> — 専門学生5名の現場見学を手配・案内。就職内定につながったとの報告あり。
+            </div>
+          </div>
+          <div class="achievement-item">
+            <span class="achievement-date">2024/11</span>
+            <div class="achievement-content">
+              <strong>建設現場 作業指導</strong> — 未経験から現場デビュー希望者に1週間指導。無事現場に配置。
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- レビュー -->
+      <section class="mypage-section" id="reviews">
+        <h2 class="mypage-section-title">レビュー</h2>
+        <div class="reviews-summary">
+          <span class="reviews-rating">4.8</span>
+          <span class="reviews-stars">★★★★★</span>
+          <span class="reviews-count">12件のレビュー</span>
+        </div>
+        <div class="review-list">
+          <article class="review-card">
+            <div class="review-card-header">
+              <span class="review-card-rating">★★★★★</span>
+              <span class="review-card-date">2025/02/15</span>
+            </div>
+            <p class="review-card-text">現場で丁寧に教えていただき、鉄筋の組み方がしっかり身につきました。また機会があればお願いしたいです。</p>
+            <p class="review-card-from">— 依頼者A（建設現場 作業指導）</p>
+          </article>
+          <article class="review-card">
+            <div class="review-card-header">
+              <span class="review-card-rating">★★★★★</span>
+              <span class="review-card-date">2025/01/28</span>
+            </div>
+            <p class="review-card-text">図面が全く読めなかったのですが、実物を見ながら教えてもらえて理解が深まりました。実務で役立っています。</p>
+            <p class="review-card-from">— 依頼者B（図面読み・墨出しサポート）</p>
+          </article>
+          <article class="review-card">
+            <div class="review-card-header">
+              <span class="review-card-rating">★★★★☆</span>
+              <span class="review-card-date">2024/12/10</span>
+            </div>
+            <p class="review-card-text">学生の見学を快く引き受けてくださり、現場のリアルな話も聞けて良かったです。就職の参考になりました。</p>
+            <p class="review-card-from">— 依頼者C（現場見学コーディネート）</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">WorkMatch</a>
+          <p>スキルシェア・仕事マッチング</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">利用規約</a>
+          <a href="#">プライバシーポリシー</a>
+          <a href="#">お問い合わせ</a>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; WorkMatch Mock.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.mypage-tab');
+      var sections = document.querySelectorAll('.mypage-section');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function (e) {
+          e.preventDefault();
+          var targetId = tab.getAttribute('href').slice(1);
+          tabs.forEach(function (t) { t.classList.remove('mypage-tab--active'); t.setAttribute('aria-selected', 'false'); });
+          tab.classList.add('mypage-tab--active');
+          tab.setAttribute('aria-selected', 'true');
+          sections.forEach(function (s) {
+            if (s.id === targetId) s.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
